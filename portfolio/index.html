@@ -1,65 +1,407 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Wajeeha Batool — frontend developer and software engineering student in Karachi, Pakistan.">
-  <title>Wajeeha Batool — Personal Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wajeeha Batool - Frontend Developer Portfolio">
+  <title>Wajeeha Batool | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Kalam:wght@400;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <div class="paper-grain" aria-hidden="true"></div>
-  <header class="site-header"><a class="wordmark" href="#home"><span class="stamp">WB</span><span>Wajeeha Batool<span class="period">.</span></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Selected work</a><a href="#education">Education</a><a class="nav-contact" href="#contact">Say hello <span>↗</span></a></nav>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home">
+      <span class="stamp">WB</span>
+      <span>Wajeeha Batool<span class="period">.</span></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation"
+      aria-expanded="false">☰</button>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Selected work</a>
+      <a href="#education">Education</a>
+      <a class="nav-contact" href="#contact">Say hello ↗</a>
+    </nav>
   </header>
+
   <main>
     <section class="hero wrap" id="home">
-      <div class="hero-copy"><p class="eyebrow"><span class="tiny-star">✳</span> PORTFOLIO · 2026 · KARACHI, PAKISTAN</p>
+      <div class="hero-copy">
+        <p class="eyebrow">✳ PORTFOLIO · 2026 · KARACHI, PAKISTAN</p>
+
         <h1>Making the<br>web feel <em>human.</em></h1>
-        <p class="hero-intro">Hey, I'm <strong>Wajeeha Batool</strong> — a frontend developer and Software Engineering student who enjoys turning thoughtful ideas into useful, welcoming digital experiences.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="mailto:zaidiwajeeha34@gmail.com">Let's connect <span>↗</span></a></div>
-        <p class="hand-note">curious mind · careful details · clean code</p>
+
+        <p class="hero-intro">
+          Hey, I'm <strong>Wajeeha Batool</strong> — a frontend developer
+          and Software Engineering student who enjoys turning thoughtful
+          ideas into useful, welcoming digital experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">
+            Explore my work ↘
+          </a>
+          <a class="text-link" href="mailto:zaidiwajeeha34@gmail.com">
+            Let's connect ↗
+          </a>
+        </div>
+
+        <p class="hand-note">
+          curious mind · careful details · clean code
+        </p>
       </div>
-      <div class="hero-art" aria-label="Hand-drawn illustration of a creative workspace">
-        <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+
+      <div class="hero-art">
+        <div class="sun"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
         <div class="note note-top">ideas<br>into interface</div>
-        <div class="laptop"><div class="screen"><div class="screen-bar"><i></i><i></i><i></i></div><div class="screen-code"><b>const</b> idea = <strong>"hello"</strong>;<br><span>design</span>(idea);<br><b>build</b>(withCare);<br><i>// keep it human</i></div></div><div class="keyboard"></div></div>
-        <div class="plant"><span></span><span></span><span></span><b></b></div><div class="scribble">✳</div><div class="note note-bottom">made with<br>intention ♡</div>
+
+        <div class="laptop">
+          <div class="screen">
+            <div class="screen-bar">
+              <i></i><i></i><i></i>
+            </div>
+            <div class="screen-code">
+              <b>const</b> idea = <strong>"hello"</strong>;<br>
+              <span>design</span>(idea);<br>
+              <b>build</b>(withCare);<br>
+              <i>// keep it human</i>
+            </div>
+          </div>
+          <div class="keyboard"></div>
+        </div>
+
+        <div class="plant">
+          <span></span><span></span><span></span><b></b>
+        </div>
+
+        <div class="scribble">✳</div>
+        <div class="note note-bottom">made with<br>intention ♡</div>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="line"></span><span>01 / 05</span></div>
+
+      <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="line"></span>
+        <span>01 / 05</span>
+      </div>
     </section>
 
-    <section class="section wrap about" id="about"><div class="section-kicker">01 — A LITTLE ABOUT ME</div><div class="about-layout"><h2>Developer by study.<br><em>Creative by nature.</em></h2><div class="about-copy"><p>I'm currently pursuing a Bachelor's degree in Software Engineering at <strong>Sir Syed University of Engineering &amp; Technology (SSUET)</strong> in Karachi, Pakistan.</p><p>I work across frontend web development with HTML, CSS and JavaScript, desktop interfaces with Java and JavaFX, and projects involving Python, Flask, FastAPI and MongoDB. I also enjoy shaping ideas in Figma before bringing them to life in code.</p><p>I care about the small things: clear structure, accessible interactions, responsive layouts and the feeling a person gets when a product simply makes sense.</p><div class="signature">Wajeeha <span>✎</span></div></div></div>
-      <div class="fact-strip"><div><b>7+</b><span>Projects built</span></div><div><b>SSUET</b><span>Software Engineering</span></div><div><b>UI / UX</b><span>People-first approach</span></div></div>
+    <section class="section wrap about" id="about">
+      <div class="section-kicker">01 — A LITTLE ABOUT ME</div>
+
+      <div class="about-layout">
+        <h2>Developer by study.<br><em>Creative by nature.</em></h2>
+
+        <div class="about-copy">
+          <p>
+            I'm currently pursuing a Bachelor's degree in Software
+            Engineering at <strong>Sir Syed University of Engineering
+            & Technology (SSUET)</strong> in Karachi, Pakistan.
+          </p>
+
+          <p>
+            I work across frontend web development with HTML, CSS and
+            JavaScript, desktop interfaces with Java and JavaFX, and
+            projects involving Python, Flask, FastAPI and MongoDB.
+          </p>
+
+          <p>
+            I care about clear structure, accessible interactions,
+            responsive layouts and user-friendly experiences.
+          </p>
+
+          <div class="signature">Wajeeha ✎</div>
+        </div>
+      </div>
+
+      <div class="fact-strip">
+        <div><b>7+</b><span>Projects built</span></div>
+        <div><b>SSUET</b><span>Software Engineering</span></div>
+        <div><b>UI / UX</b><span>People-first approach</span></div>
+      </div>
     </section>
 
-    <section class="section skills-section" id="skills"><div class="wrap"><div class="section-kicker">02 — MY TOOLKIT</div><div class="section-heading"><h2>Things I work <em>with.</em></h2><p>A growing collection of tools and technologies I use to learn, design and build.</p></div>
-      <div class="tool-grid"><article class="tool-card"><span class="tool-number">A.</span><h3>Languages</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript ES6+</span><span>Python</span><span>Java</span></div></article><article class="tool-card"><span class="tool-number">B.</span><h3>Frameworks &amp; libraries</h3><div class="tags"><span>Bootstrap</span><span>Flask</span><span>FastAPI</span><span>JavaFX</span></div></article><article class="tool-card"><span class="tool-number">C.</span><h3>Tools I use</h3><div class="tags"><span>Git</span><span>GitHub</span><span>Postman</span><span>VS Code</span><span>NetBeans</span><span>Figma</span></div></article><article class="tool-card"><span class="tool-number">D.</span><h3>Platforms &amp; data</h3><div class="tags"><span>MongoDB</span><span>WordPress</span><span>Odoo</span><span>Microsoft Office</span><span>Netlify</span><span>Vercel</span></div></article></div>
-    </div></section>
+    <section class="section skills-section" id="skills">
+      <div class="wrap">
+        <div class="section-kicker">02 — MY TOOLKIT</div>
 
-    <section class="section wrap work-section" id="work"><div class="section-kicker">03 — SELECTED WORK</div><div class="section-heading"><h2>A few things I've <em>made.</em></h2><p>Experiments, coursework and practical projects — each one taught me something new.</p></div>
+        <div class="section-heading">
+          <h2>Things I work <em>with.</em></h2>
+          <p>A growing collection of tools and technologies I use to learn, design and build.</p>
+        </div>
+
+        <div class="tool-grid">
+          <article class="tool-card">
+            <span class="tool-number">A.</span>
+            <h3>Languages</h3>
+            <div class="tags">
+              <span>HTML5</span><span>CSS3</span>
+              <span>JavaScript ES6+</span><span>Python</span><span>Java</span>
+            </div>
+          </article>
+
+          <article class="tool-card">
+            <span class="tool-number">B.</span>
+            <h3>Frameworks & libraries</h3>
+            <div class="tags">
+              <span>Bootstrap</span><span>Flask</span>
+              <span>FastAPI</span><span>JavaFX</span>
+            </div>
+          </article>
+
+          <article class="tool-card">
+            <span class="tool-number">C.</span>
+            <h3>Tools I use</h3>
+            <div class="tags">
+              <span>Git</span><span>GitHub</span>
+              <span>Postman</span><span>VS Code</span>
+              <span>NetBeans</span><span>Figma</span>
+            </div>
+          </article>
+
+          <article class="tool-card">
+            <span class="tool-number">D.</span>
+            <h3>Platforms & data</h3>
+            <div class="tags">
+              <span>MongoDB</span><span>WordPress</span>
+              <span>Odoo</span><span>Microsoft Office</span>
+              <span>Netlify</span><span>Vercel</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap work-section" id="work">
+      <div class="section-kicker">03 — SELECTED WORK</div>
+
+      <div class="section-heading">
+        <h2>A few things I've <em>made.</em></h2>
+        <p>Experiments, coursework and practical projects — each one taught me something new.</p>
+      </div>
+
       <div class="project-grid">
-        <article class="project project-large"><div class="project-art floral-art"><span class="art-label">01 / WEB DESIGN</span><div class="flower">✿</div><div class="flower small">✿</div><span class="art-word">bloom<br>beautifully</span></div><div class="project-info"><div><h3>Floral Haven</h3><p>An elegant, responsive flower shop website with curated floral collections, clear visual hierarchy and smooth mobile-first browsing.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div><a class="round-link" href="https://floral-haven-two.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-foot"><span>LIVE WEBSITE</span><a href="https://floral-haven-two.vercel.app/" target="_blank" rel="noopener">Visit project ↗</a></div></article>
-        <article class="project"><div class="project-art cogni-art"><span class="art-label">02 / DESKTOP APP</span><div class="cogni-symbol">⇄</div><span class="art-word">skills<br>in motion</span></div><div class="project-info"><div><h3>CogniTrade</h3><p>A skill marketplace concept for exchanging, offering and selling skills, with chat and learning resources.</p><div class="tags"><span>Java</span><span>JavaFX</span><span>MongoDB</span></div></div></div><div class="project-foot"><span>DESKTOP APPLICATION</span><span>↗</span></div></article>
-        <article class="project"><div class="project-art jamie-art"><span class="art-label">03 / AI &amp; LEARNING</span><div class="bot-face">: )</div><span class="art-word">learn<br>with joy</span></div><div class="project-info"><div><h3>Jamie Children's AI Buddy</h3><p>An AI-powered learning platform designed to make education more engaging, supportive and interactive for children.</p><div class="tags"><span>Python</span><span>Flask</span><span>FastAPI</span><span>JavaScript</span></div></div></div><div class="project-foot"><span>AI LEARNING PLATFORM</span><span>↗</span></div></article>
-        <article class="project"><div class="project-art weather-art"><span class="art-label">04 / WEB APP</span><div class="weather-icon">☼</div><span class="art-word">a little<br>forecast</span></div><div class="project-info"><div><h3>Weather Application</h3><p>Weather updates, temperature, humidity and location-based forecasts through live API integration.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div></div></div><div class="project-foot"><span>API INTEGRATION</span><span>↗</span></div></article>
-        <article class="project"><div class="project-art event-art"><span class="art-label">05 / WEB DESIGN</span><div class="calendar-icon">✳<small>EVENT<br>DAY</small></div><span class="art-word">make it<br>happen</span></div><div class="project-info"><div><h3>Event Management Website</h3><p>A web experience concept for presenting and organising events with a clear, approachable interface.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></div><div class="project-foot"><span>WEB PROJECT</span><span>↗</span></div></article>
-        <article class="project"><div class="project-art marksheet-art"><span class="art-label">06 / UTILITY</span><div class="sheet-icon">▤<b> A+</b></div><span class="art-word">numbers<br>made simple</span></div><div class="project-info"><div><h3>Marksheet Generator</h3><p>A utility project focused on presenting student marks and results in a structured format.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></div><div class="project-foot"><span>UTILITY PROJECT</span><span>↗</span></div></article>
-        <article class="project"><div class="project-art webapps-art"><span class="art-label">07 / EXPERIMENTS</span><div class="window-icon"><i></i><i></i><i></i><b> &lt;/&gt; </b></div><span class="art-word">small ideas<br>big learning</span></div><div class="project-info"><div><h3>Other WebApps</h3><p>A collection of smaller web experiments and practice projects built while exploring frontend development.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></div><div class="project-foot"><span>WEB EXPERIMENTS</span><span>↗</span></div></article>
+
+        <article class="project project-large">
+          <div class="project-art floral-art">
+            <span class="art-label">01 / WEB DESIGN</span>
+            <div class="flower">✿</div>
+            <div class="flower small">✿</div>
+            <span class="art-word">bloom<br>beautifully</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Floral Haven</h3>
+              <p>An elegant, responsive flower shop website with curated floral collections.</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span>
+                <span>JavaScript</span><span>Bootstrap</span>
+              </div>
+            </div>
+            <a class="round-link" href="https://floral-haven-two.vercel.app/" target="_blank" rel="noopener">↗</a>
+          </div>
+          <div class="project-foot">
+            <span>LIVE WEBSITE</span>
+            <a href="https://floral-haven-two.vercel.app/" target="_blank" rel="noopener">Visit project ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-art cogni-art">
+            <span class="art-label">02 / DESKTOP APP</span>
+            <div class="cogni-symbol">⇄</div>
+            <span class="art-word">skills<br>in motion</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>CogniTrade</h3>
+              <p>A skill marketplace concept for exchanging, offering and selling skills.</p>
+              <div class="tags"><span>Java</span><span>JavaFX</span><span>MongoDB</span></div>
+            </div>
+          </div>
+          <div class="project-foot"><span>DESKTOP APPLICATION</span></div>
+        </article>
+
+        <article class="project">
+          <div class="project-art jamie-art">
+            <span class="art-label">03 / AI & LEARNING</span>
+            <div class="bot-face">: )</div>
+            <span class="art-word">learn<br>with joy</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Jamie Children's AI Buddy</h3>
+              <p>An AI-powered learning platform designed for children.</p>
+              <div class="tags"><span>Python</span><span>Flask</span><span>FastAPI</span><span>JavaScript</span></div>
+            </div>
+          </div>
+          <div class="project-foot"><span>AI LEARNING PLATFORM</span></div>
+        </article>
+
+        <article class="project">
+          <div class="project-art weather-art">
+            <span class="art-label">04 / WEB APP</span>
+            <div class="weather-icon">☼</div>
+            <span class="art-word">a little<br>forecast</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Weather Application</h3>
+              <p>Weather updates, temperature, humidity and location-based forecasts.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div>
+            </div>
+          </div>
+          <div class="project-foot"><span>API INTEGRATION</span></div>
+        </article>
+
+        <article class="project">
+          <div class="project-art event-art">
+            <span class="art-label">05 / WEB DESIGN</span>
+            <div class="calendar-icon">✳</div>
+            <span class="art-word">make it<br>happen</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Event Management Website</h3>
+              <p>A web experience for presenting and organising events.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </div>
+          <div class="project-foot"><span>WEB PROJECT</span></div>
+        </article>
+
+        <article class="project">
+          <div class="project-art marksheet-art">
+            <span class="art-label">06 / UTILITY</span>
+            <div class="sheet-icon">▤ <b>A+</b></div>
+            <span class="art-word">numbers<br>made simple</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Marksheet Generator</h3>
+              <p>A utility project for presenting student marks and results.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </div>
+          <div class="project-foot"><span>UTILITY PROJECT</span></div>
+        </article>
+
+        <article class="project">
+          <div class="project-art webapps-art">
+            <span class="art-label">07 / EXPERIMENTS</span>
+            <div class="window-icon">
+              <i></i><i></i><i></i>
+              <b>&lt;/&gt;</b>
+            </div>
+            <span class="art-word">small ideas<br>big learning</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Other WebApps</h3>
+              <p>A collection of smaller web experiments and practice projects.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+          </div>
+          <div class="project-foot"><span>WEB EXPERIMENTS</span></div>
+        </article>
+
       </div>
     </section>
 
-    <section class="section education-section" id="education"><div class="wrap"><div class="section-kicker">04 — THE LEARNING SO FAR</div><div class="section-heading"><h2>My education <em>path.</em></h2><p>Building a strong foundation, one step at a time.</p></div><div class="education-list"><article><span class="edu-year">CURRENT</span><div><h3>Bachelor of Software Engineering</h3><p>Sir Syed University of Engineering &amp; Technology (SSUET)</p></div><span class="edu-mark">✳</span></article><article><span class="edu-year">PREVIOUS</span><div><h3>Intermediate — Pre-Medical</h3><p>Academic background</p></div><span class="edu-mark">↗</span></article><article><span class="edu-year">PREVIOUS</span><div><h3>Matriculation — General Science</h3><p>Academic background</p></div><span class="edu-mark">↗</span></article></div></div></section>
+    <section class="section education-section" id="education">
+      <div class="wrap">
+        <div class="section-kicker">04 — THE LEARNING SO FAR</div>
 
-    <section class="contact-section" id="contact"><div class="wrap contact-wrap"><div class="section-kicker">05 — YOUR TURN</div><h2>Have a good idea?<br><em>Let's talk about it.</em></h2><p>Open to frontend opportunities, internships, collaborations and thoughtful conversations.</p><a class="button button-paper" href="mailto:zaidiwajeeha34@gmail.com">zaidiwajeeha34@gmail.com <span>↗</span></a>
-      <div class="phone-contact" aria-label="Phone and WhatsApp contact">
-        <div class="phone-detail"><span class="phone-label">CALL OR MESSAGE</span><a class="phone-number" href="tel:+923153520626">+92 315 3520626</a></div>
-        <a class="whatsapp-link" href="https://wa.me/923153520626" target="_blank" rel="noopener noreferrer">Message on WhatsApp <span>↗</span></a>
+        <div class="section-heading">
+          <h2>My education <em>path.</em></h2>
+          <p>Building a strong foundation, one step at a time.</p>
+        </div>
+
+        <div class="education-list">
+          <article>
+            <span class="edu-year">CURRENT</span>
+            <div>
+              <h3>Bachelor of Software Engineering</h3>
+              <p>Sir Syed University of Engineering & Technology (SSUET)</p>
+            </div>
+            <span class="edu-mark">✳</span>
+          </article>
+
+          <article>
+            <span class="edu-year">PREVIOUS</span>
+            <div>
+              <h3>Intermediate — Pre-Medical</h3>
+              <p>Academic background</p>
+            </div>
+            <span class="edu-mark">↗</span>
+          </article>
+
+          <article>
+            <span class="edu-year">PREVIOUS</span>
+            <div>
+              <h3>Matriculation — General Science</h3>
+              <p>Academic background</p>
+            </div>
+            <span class="edu-mark">↗</span>
+          </article>
+        </div>
       </div>
-      <div class="contact-bottom"><span>KARACHI, PAKISTAN</span><div><a href="https://github.com/wajehabatool-34" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/wajeha-batool-06a028407/" target="_blank" rel="noopener">LinkedIn ↗</a></div><span>THANKS FOR STOPPING BY ♡</span></div></div></section>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-wrap">
+        <div class="section-kicker">05 — YOUR TURN</div>
+
+        <h2>Have a good idea?<br><em>Let's talk about it.</em></h2>
+
+        <p>Open to frontend opportunities, internships, collaborations and thoughtful conversations.</p>
+
+        <a class="button button-paper" href="mailto:zaidiwajeeha34@gmail.com">
+          zaidiwajeeha34@gmail.com ↗
+        </a>
+
+        <div class="phone-contact">
+          <div class="phone-detail">
+            <span class="phone-label">CALL OR MESSAGE</span>
+            <a class="phone-number" href="tel:+923153520626">+92 315 3520626</a>
+          </div>
+
+          <a class="whatsapp-link" href="https://wa.me/923153520626"
+            target="_blank" rel="noopener noreferrer">
+            Message on WhatsApp ↗
+          </a>
+        </div>
+
+        <div class="contact-bottom">
+          <span>KARACHI, PAKISTAN</span>
+          <div>
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <span>THANKS FOR STOPPING BY ♡</span>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><span>© 2026 Wajeeha Batool</span><span>Designed &amp; hand-coded with care.</span><a href="#home">Back to top ↑</a></footer>
+
+  <footer class="footer">
+    <span>© 2026 Wajeeha Batool</span>
+    <span>Designed & hand-coded with care.</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
   <script src="script.js"></script>
-</body></html>
+</body>
+</html>
